@@ -338,7 +338,7 @@
                             <button type="button" class="btn btn-gold py-2 fw-bold" onclick="window.print();">
                                 <i class="fa-solid fa-print me-1"></i> Imprimir Factura
                             </button>
-                            <asp:Button ID="btnLimpiar" runat="server" Text="🗑 Eliminar Pedido" CssClass="btn btn-outline-danger btn-sm border-0 py-2" OnClick="btnLimpiar_Click" />
+                            <asp:Button  ID ="btnLimpiar" runat="server" Text="🗑 Eliminar Pedido" CssClass="btn btn-outline-danger btn-sm border-0 py-2" OnClick="btnLimpiar_Click" />
                         </div>
                     </div>
                 </div>
